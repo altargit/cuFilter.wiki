@@ -1,2 +1,3 @@
-Welcome to the cuFilter wiki!
-:math:`\frac{ \sum_{t=0}^{N}f(t,k) }{N}`
+=========================================
+ReStructuredText (rst): plain text markup
+=========================================
